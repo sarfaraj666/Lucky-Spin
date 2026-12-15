@@ -1,0 +1,23 @@
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% 42%,#4c237d,transparent 65%),#100b29;color:white;font:16px system-ui,sans-serif;min-height:100svh;display:grid;place-items:center}
+main{text-align:center;padding:24px 0;width:min(92vw,470px)}
+header{display:flex;justify-content:space-between;align-items:center;color:#dcd1f9;font-size:14px}
+b{color:#ffdf79;font-size:19px}
+header span{display:flex;align-items:center;gap:7px}
+.coin{display:inline-grid;place-items:center;background:#ffb929;border:2px solid #ffe890;color:#b96506;border-radius:50%;width:22px;height:22px;font-style:normal}
+h1{margin:16px 0 0;font:italic 1000 clamp(40px,10vw,66px)/1.15 system-ui;letter-spacing:-.06em;text-shadow:0 4px #912475,0 7px #260f48}
+em{color:#ffdb58}
+p:empty{display:none} h1:has(+ p:empty){margin-bottom:32px} p{color:#ded0ff;margin:10px 0 24px}
+.wheel{width:min(87vw,440px,54svh);margin:auto;position:relative;filter:drop-shadow(0 10px 0 #301058) drop-shadow(0 0 20px #b454ff55)}
+canvas{display:block;width:100%;height:auto}
+.wheel:after{content:"";position:absolute;top:-3%;left:44%;width:12%;height:16%;background:linear-gradient(115deg,#fff6a8,#ffbf25 55%,#ec7800);clip-path:polygon(0 12%,20% 0,80% 0,100% 12%,50% 100%)}
+button{cursor:pointer;border:0;border-radius:50px;background:linear-gradient(#ffe97b,#ffb921);color:#431c31;font:bold 21px system-ui;padding:14px 20px;width:76%;margin:30px 0 8px;box-shadow:0 6px #d36b15,0 10px 28px #faab2638;transition:transform .15s}
+button:hover{transform:translateY(-2px)}
+button:active{transform:translateY(3px)}
+button:disabled{cursor:wait;filter:saturate(.55)}
+
+dialog{background:#291656;color:white;border:2px solid #ae87ed;border-radius:28px;text-align:center;width:min(88vw,350px);padding:32px 16px}
+dialog::backdrop{background:#09031cc9;backdrop-filter:blur(5px)}
+h2{font-size:36px;color:#ffda60;margin:8px 0}
+dialog button{font-size:17px;margin-top:16px}
+dialog{overflow:visible} #confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden}
