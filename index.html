@@ -1,22 +1,19 @@
 <!doctype html>
 <html lang="en">
+<head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lucky Spin</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lucky Number Wheel</title>
 <link rel="stylesheet" href="style.css">
+</head>
+<body>
 <main>
-<header><span><i class="coin">★</i> Coins <b id="score">0</b></span><span>Spins <b id="count">0</b></span></header>
-<h1>LUCKY <em>SPIN</em></h1>
-<p id="status" aria-live="polite"></p>
-<div class="wheel"><canvas width="1000" height="1000" aria-label="Lucky wheel with eight equal prizes"></canvas></div>
-<button id="spin">↻ &nbsp; SPIN NOW</button>
+<h1>Lucky <span>Number</span> Wheel</h1>
+
+<div class="wheel"><canvas width="1200" height="1200" aria-label="Number wheel from 1 to 10"></canvas><div class="hub"><small>RESULT</small><strong aria-live="polite">?</strong></div></div>
+<button id="spin">Spin the wheel</button>
 
 </main>
-<dialog aria-labelledby="reward"><div id="message"></div><h2 id="reward"></h2><button id="again">Play Again</button><div id="confetti" aria-hidden="true"></div></dialog>
 <script src="script.js"></script>
+</body>
 </html>
-
-
-
-
-
